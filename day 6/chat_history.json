@@ -1,0 +1,142 @@
+[
+    {
+        "role": "user",
+        "content": "Hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Hi!"
+    },
+    {
+        "role": "user",
+        "content": "c:\\Users\\Hp\\AppData\\Local\\Microsoft\\WindowsApps\\python3.11.exe \"e:/intern/python-ai-ml-internship/day 6/bot.py\""
+    },
+    {
+        "role": "assistant",
+        "content": "Hi there!"
+    },
+    {
+        "role": "user",
+        "content": "DS"
+    },
+    {
+        "role": "assistant",
+        "content": "Sorry, I don't understand."
+    },
+    {
+        "role": "user",
+        "content": "FG"
+    },
+    {
+        "role": "assistant",
+        "content": "Sorry, I don't understand."
+    },
+    {
+        "role": "user",
+        "content": "YI"
+    },
+    {
+        "role": "assistant",
+        "content": "Sorry, I don't understand."
+    },
+    {
+        "role": "user",
+        "content": "BYE"
+    },
+    {
+        "role": "assistant",
+        "content": "Goodbye!"
+    },
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello! How can I help?"
+    },
+    {
+        "role": "user",
+        "content": "help"
+    },
+    {
+        "role": "assistant",
+        "content": "You can ask me about Python."
+    },
+    {
+        "role": "user",
+        "content": "python"
+    },
+    {
+        "role": "assistant",
+        "content": "Python is a programming language."
+    },
+    {
+        "role": "user",
+        "content": "bye"
+    },
+    {
+        "role": "assistant",
+        "content": "Goodbye!"
+    },
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello! How can I help?"
+    },
+    {
+        "role": "user",
+        "content": "python"
+    },
+    {
+        "role": "assistant",
+        "content": "Python is a programming language."
+    },
+    {
+        "role": "user",
+        "content": "bye"
+    },
+    {
+        "role": "assistant",
+        "content": "Goodbye!"
+    },
+    {
+        "role": "user",
+        "content": "bye"
+    },
+    {
+        "role": "assistant",
+        "content": "Goodbye!"
+    },
+    {
+        "user": "c:\\Users\\Hp\\AppData\\Local\\Microsoft\\WindowsApps\\python3.11.exe \"e:/intern/python-ai-ml-internship/day 6/expense_tracker.py\"",
+        "bot": "Hi there!"
+    },
+    {
+        "user": "hello",
+        "bot": "Hello! How can I help?"
+    },
+    {
+        "user": "python expense_tracker.py",
+        "bot": "Python is a programming language."
+    },
+    {
+        "user": "hi",
+        "bot": "Hi there!"
+    },
+    {
+        "user": "help",
+        "bot": "You can ask me about Python."
+    },
+    {
+        "user": "python",
+        "bot": "Python is a programming language."
+    },
+    {
+        "user": "thank you",
+        "bot": "Sorry, I don't understand."
+    }
+]
