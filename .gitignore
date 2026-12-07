@@ -8,3 +8,6 @@ venv/
 env/
 .ipynb_checkpoints/
 .env
+app.log
+chat_history.json
+expenses.csv
