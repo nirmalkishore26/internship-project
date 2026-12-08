@@ -1,0 +1,32 @@
+[
+    {
+        "student_id": 101,
+        "name": "nikky",
+        "age": 20,
+        "course": "sid"
+    },
+    {
+        "student_id": 102,
+        "name": "nirmal",
+        "age": 20,
+        "course": "aids"
+    },
+    {
+        "student_id": 104,
+        "name": "raj",
+        "age": 20,
+        "course": "cyber"
+    },
+    {
+        "student_id": 106,
+        "name": "nnnn",
+        "age": 23,
+        "course": "python"
+    },
+    {
+        "student_id": 1,
+        "name": "1",
+        "age": 2,
+        "course": "2"
+    }
+]
