@@ -1,0 +1,15 @@
+student_id,name,department,gender,city,age,marks,join_date,age_group
+1,Rahul,CSE,Male,Chennai,21.0,85.0,2025-01-10,Young
+2,Priya,ECE,Female,Chennai,22.0,90.0,2025-02-15,Middle
+3,Arun,CSE,Male,Bengaluru,21.5,78.0,2025-03-10,Middle
+4,Sneha,MECH,Female,Mumbai,23.0,88.0,2025-01-20,Middle
+5,Kumar,CSE,Male,Unknown,24.0,82.0,2025-04-12,Senior
+6,Anjali,ECE,Female,Delhi,22.0,95.0,2025-02-20,Middle
+7,Vijay,MECH,Male,Chennai,21.0,86.0,2025-03-15,Young
+8,Meena,CSE,Female,Pune,21.5,82.0,2025-04-01,Middle
+9,Ravi,ECE,Male,Bengaluru,25.0,75.0,2025-05-10,Senior
+10,Divya,CSE,Female,Mumbai,22.0,91.0,2025-05-15,Middle
+12,Karthik,MECH,Male,Delhi,23.0,86.0,2025-06-01,Middle
+13,Aman,CSE,Unknown,Chennai,20.0,80.0,2025-06-10,Young
+14,Neha,ECE,Female,Pune,24.0,89.0,2025-07-01,Senior
+15,Suresh,MECH,Male,Chennai,26.0,84.0,2025-07-15,Senior

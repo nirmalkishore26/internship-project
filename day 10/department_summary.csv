@@ -1,0 +1,4 @@
+department,total_students,average_age,average_marks,highest_marks,lowest_marks
+CSE,6,21.67,83.0,91.0,78.0
+ECE,4,23.25,87.25,95.0,75.0
+MECH,4,23.25,86.0,88.0,84.0

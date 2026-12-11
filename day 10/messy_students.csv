@@ -1,0 +1,17 @@
+
+student_id,name,department,gender,city,age,marks,join_date
+1, rahul ,CSE,Male,Chennai,21,85,2025-01-10
+2,PRIYA,ece,Female, chennai ,22,90,15/02/2025
+3,Arun,CSE,male,Bengaluru,,78,2025-03-10
+4, Sneha ,MECH,Female,Mumbai,23,88,20-01-2025
+5,Kumar,cse,Male,,24,,2025-04-12
+6,ANJALI,ECE,female,Delhi,22,95,2025/02/20
+7,Vijay,mech,Male,Chennai,21,999,2025-03-15
+8,Meena,CSE,Female,Pune,,82,01/04/2025
+9,Ravi,ECE,Male,bengaluru,25,75,2025-05-10
+10,Divya,CSE,Female,Mumbai,22,91,2025-05-15
+10,Divya,CSE,Female,Mumbai,22,91,2025-05-15
+12,Karthik,MECH,Male,Delhi,23,86,2025-06-01
+13, aman,cse,,Chennai,20,80,2025-06-10
+14,NEHA ,ECE,FEMALE,Pune,24,89,2025-07-01
+15,Suresh,MECH,Male,Chennai,26,84,2025-07-15
