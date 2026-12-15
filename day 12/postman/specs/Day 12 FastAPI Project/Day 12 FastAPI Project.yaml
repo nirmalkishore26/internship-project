@@ -1,0 +1,84 @@
+openapi: 3.0.0
+info:
+  title: Day 12 FastAPI Project
+  version: 1.0.0
+  description: ''
+servers:
+  - url: 'http://127.0.0.1:8000'
+paths:
+  /:
+    get:
+      summary: HOME API
+      responses: {}
+  /health:
+    get:
+      summary: HEALTH API
+      responses: {}
+  /students:
+    get:
+      summary: GET ALL STUDENT
+      responses: {}
+  /students/1:
+    get:
+      summary: GET ON STUDENT
+      responses: {}
+  /chat:
+    post:
+      summary: CHATBOT API
+      responses: {}
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                message:
+                  type: string
+            example:
+              message: Hello
+  /items:
+    post:
+      summary: create item
+      responses: {}
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                id:
+                  type: integer
+                name:
+                  type: string
+                price:
+                  type: integer
+            example:
+              id: 1
+              name: Laptop
+              price: 55000
+    get:
+      summary: get all items
+      responses: {}
+  /items/1:
+    put:
+      summary: update item
+      responses: {}
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                id:
+                  type: integer
+                name:
+                  type: string
+                price:
+                  type: integer
+            example:
+              id: 1
+              name: Laptop
+              price: 60000
+    delete:
+      summary: DELETE ITEM
+      responses: {}

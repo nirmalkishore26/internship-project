@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://127.0.0.1:8000/chat
+method: POST
+body:
+  type: json
+  content: "{\r\n  \"message\": \"Hello\"\r\n}"
+order: 5000

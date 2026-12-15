@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://127.0.0.1:8000/items/1
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"id\": 1,\r
+
+    \  \"name\": \"Laptop\",\r
+
+    \  \"price\": 60000\r
+
+    }"
+order: 8000
