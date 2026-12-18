@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 13 FastAPI</title>
+</head>
+<body>
+
+    <h2>FastAPI Chat Application</h2>
+
+    <input type="text" id="message"
+           placeholder="Enter message">
+
+    <button onclick="sendMessage()">Send</button>
+
+    <h3>Response:</h3>
+    <p id="result"></p>
+
+    <script>
+        async function sendMessage() {
+
+            const message =
+                document.getElementById("message").value;
+
+            const response = await fetch(
+                "http://127.0.0.1:8000/chat",
+                {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        session_id: "user123",
+                        message: message
+                    })
+                }
+            );
+
+            const data = await response.json();
+
+            document.getElementById("result").innerText =
+                data.reply;
+        }
+    </script>
+
+</body>
+</html>

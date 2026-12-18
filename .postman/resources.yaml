@@ -1,0 +1,19 @@
+# Use this workspace to collaborate
+workspace:
+  id: c922fed9-bd8d-4b87-8f63-039f1154ac7e
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../postman/collections/Day 12 FastAPI Project: 60861921-c02ac66c-c443-4c63-92de-515de0b95a51
+
+localResources:
+  specs:
+    - ../postman/specs/Day 12 FastAPI Project/Day 12 FastAPI Project.yaml
+    - ./../E:/intern/python-ai-ml-internship/day 12/postman/specs/Day 12 FastAPI Project/Day 12 FastAPI Project.yaml
+    - ./../E:/intern/python-ai-ml-internship/day 12/openapi.yaml
+resourceNameMappings:
+  specs:
+    - ../day 12/postman/specs/Day 12 FastAPI Project/Day 12 FastAPI Project.yaml: Day 12 FastAPI Project.yaml
+    - ../day 12/openapi.yaml: openapi.yaml
